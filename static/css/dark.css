@@ -1,0 +1,59 @@
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --night: #191719;
+    --panel: #292528;
+    --rose: #f1baba;
+    --ink: #f5eeed;
+    --muted: #d0c3c4;
+    --line: #504346;
+  }
+  html, html body, body.loaded > section:not(.cover), body.loaded footer,
+  body.loaded .chatbot-section, body.loaded .chat-area, body.loaded .calendar-deco,
+  body.loaded p.letter, body.loaded .letter-container, body.loaded .chatbot-wrapper,
+  body.loaded .photo-item {
+    background: var(--night) !important;
+    color: var(--ink) !important;
+  }
+  body.loaded :is(.accordion-item,.accordion-button,.accordion-content,
+    .account-accordion-item,.account-accordion-button,.account-accordion-content,
+    .calendar-btn,.gallery-expand-btn,.location-tabs,.location-content,
+    .chatbot-container,.suggested-question,.chat-input-area,.message-card,
+    .form-modal-content,.pagination button,.message-bubble.bot) {
+    background: var(--panel) !important;
+    border-color: var(--line) !important;
+    color: var(--ink) !important;
+  }
+  body.loaded :is(.chat-input-container,input,textarea) {
+    background: var(--night) !important;
+    color: var(--ink) !important;
+    border-color: var(--line) !important;
+  }
+  body.loaded :is(.letter-container,.family-description,p.letter,.ceremony-date,
+    .accordion-item,.account-accordion-item,.location-content,.form-label,
+    .message-card,.calendar-btn,.gallery-expand-btn) :is(p,span,strong,div),
+  body.loaded :is(.letter-container,p.letter,.family-description,.ceremony-date,
+    .calendar-deco [style*="color:#111"],.form-label,.form-modal-close) {
+    color: var(--ink) !important;
+  }
+  body.loaded :is(.subtitle,.empty-chat-text,.form-hint,.form-modal-subtitle,
+    .char-counter,.loading-state,.location-tab,.calendar-deco [style*="color:#999"]),
+  body.loaded ::placeholder { color: var(--muted) !important; }
+  body.loaded :is(.title,.sub-title,.account-title,.form-modal-title,
+    .calendar-deco h2,.snap-subtitle-en,.family-description .groom-name,
+    .family-description .bride-name,.accordion-icon,.required) {
+    color: var(--rose) !important;
+  }
+  body.loaded .calendar-deco div { border-color: var(--line) !important; }
+  body.loaded .calendar-deco [style*="#f2b6b6"],
+  body.loaded :is(.chatbot-header,.chat-send-button,.location-tab-indicator,
+    .write-button,.submit-btn,.message-bubble.user) {
+    background: #884e59 !important;
+    color: white !important;
+  }
+  body.loaded .chatbot-container .message-bubble .message-text {
+    background: transparent !important;
+    color: inherit !important;
+  }
+  body.loaded .location-tab.active { color: white !important; }
+}
